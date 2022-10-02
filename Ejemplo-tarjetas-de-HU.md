@@ -6,4 +6,4 @@
 
 ![](https://ibb.co/QXzkFtZ)
 ![](https://ibb.co/PFyJLnd)
-![](https://ibb.co/Vx15CN6)
+![](https://i.ibb.co/dtTxpcZ/Group-2-2.png)
