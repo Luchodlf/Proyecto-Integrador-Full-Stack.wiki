@@ -1,0 +1,9 @@
+Reunión 21/10/2022: Acordamos las tareas a realizar en el Sprint 2 así como la distribución de las mismas.
+
+Reunión 28/10/2022: Se realiza una reunión para comunicar la devolución del sprint 1, y se listan las tareas pendientes del sprint 0 y se distribuyen las mismas. Uno de los integrantes nos comunica que deja el cursado de la tecnicatura. En esta reunión también se tratan los avances de la tareas que ya fueron asignadas del sprint 1, y dudas que hayan surgido, el problema que presenta la mayoría son los tiempos laborales, lo que complica el avance del sprint, pero que los fines de semana todos los integrantes logran avanzar bastante en las tareas.  
+
+Reunión 30/10/2022: Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
+
+Reunión 07/11/2022: Se realiza reunión para ver los avances del sprint y las dudas que se hayan presentado. Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
+
+Reunión 10/11/2022: Se realiza reunión para ver los avances del sprint. Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
