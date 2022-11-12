@@ -4,6 +4,6 @@ Reunión 28/10/2022: Se realiza una reunión para comunicar la devolución del s
 
 Reunión 30/10/2022: Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
 
-Reunión 07/11/2022: Se realiza reunión para ver los avances del sprint y las dudas que se hayan presentado. Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
+Reunión 07/11/2022: Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
 
-Reunión 10/11/2022: Se realiza reunión para ver los avances del sprint. Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
+Reunión 10/11/2022: Se realiza una reunión para ver los avances, y las dudas que se hayan presentado, todos comunican que van avanzando en el cumplimiento de tareas según los tiempos personales, y sin dudas por el momento.
