@@ -12,3 +12,5 @@ Reunión 14/11/2022: Se suben los ultimos detalles al git y se corrige el wordpr
 
 
 Link del [sitio del grupo en WordPress](https://estudioweb.net.ar) se crea un usuario para cada integrante tal como lo solicita la consigna y un usuario admin para el grupo de docentes, por cuestiones de seguridad del hosting contratado, no permitía el ingreso de las claves dadas en la consigna por lo que se genera el usuario con la siguiente contraseña #[Mm5_20@22!
+
+Compartimos [LINK DEL VIDEO ](https://drive.google.com/file/d/1H8IZwrzgTjHojU2HpaKPnWaUmKnAJgfb/view?usp=sharing)del grupo explicando lo trabajado por cada integrante en el proyecto. Recordamos que el mismo no pudo realizarse antes dado que una integrante esta con un problemita de salud.
